@@ -970,10 +970,10 @@
                                         <i class="fas fa-gift"></i>
                                         <strong>무료 사용량:</strong> 월 60회 무료 호출 가능
                                     </div>
-                                    
-                                    <div class="alert alert-success">
-                                        <i class="fas fa-check-circle"></i>
-                                        <strong>기본 제공:</strong> 이미 설정된 API 키가 있어 바로 사용 가능합니다!
+
+                                    <div class="alert alert-warning">
+                                        <i class="fas fa-exclamation-circle"></i>
+                                        <strong>필수 입력:</strong> Google Gemini API 키를 발급받아 입력해야 합니다.
                                     </div>
                                 </div>
                                 <div class="col-md-6">
@@ -1016,17 +1016,17 @@
                                     <div class="mb-4">
                                         <label for="geminiApiKey" class="form-label">
                                             <i class="fas fa-robot text-primary"></i> Google Gemini API 키
-                                            <span class="text-muted">(선택사항)</span>
+                                            <span class="text-danger">*</span>
                                         </label>
                                         <div class="input-group">
-                                            <input type="password" class="form-control" id="geminiApiKey" 
-                                                   placeholder="AIzaSy..." value="AIzaSyDBe0JCBmlce0jVlhyXpp08pXiLbW9G7bw">
+                                            <input type="password" class="form-control" id="geminiApiKey"
+                                                   placeholder="AIzaSy...">
                                             <button class="btn btn-outline-secondary" type="button" id="toggleGeminiKey">
                                                 <i class="fas fa-eye"></i>
                                             </button>
                                         </div>
-                                        <div class="form-text text-success">
-                                            <i class="fas fa-check"></i> 기본 API 키가 제공됩니다. 개인 키 사용시 더 높은 할당량을 받을 수 있습니다.
+                                        <div class="form-text">
+                                            AI 기반 제목 최적화에 필요합니다. 위 가이드를 참고하여 발급받으세요.
                                         </div>
                                     </div>
                                     
@@ -1088,7 +1088,7 @@
         let channelData = null;
         let apiKeys = {
             youtube: localStorage.getItem('youtube_api_key') || '',
-            gemini: localStorage.getItem('gemini_api_key') || 'AIzaSyDBe0JCBmlce0jVlhyXpp08pXiLbW9G7bw'
+            gemini: localStorage.getItem('gemini_api_key') || ''
         };
 
         // API 서비스 클래스
